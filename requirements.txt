@@ -1,0 +1,6 @@
+requests>=2.31
+PySocks>=1.7
+beautifulsoup4>=4.12
+lxml>=5.0
+colorama>=0.4.6
+rich>=13.0
