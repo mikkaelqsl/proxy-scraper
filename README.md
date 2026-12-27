@@ -20,7 +20,9 @@ Original script by **@SAKURA**, packaged for Linux / macOS / Termux.
 ## Requirements
 
 - Python 3.9+
-- Windows, Linux, macOS, or Termux (Android)
+- Intended for Windows, Linux, macOS, or Termux (Android); validation for this repository
+  was performed on Termux/Android, so test dependencies and browser behavior on other
+  platforms before relying on them.
 - On Termux: `pkg install python libxml2 libxslt` then `pip install -r requirements.txt`
   - If `lxml` fails to build, edit `proxy_scraper.py` and change `BeautifulSoup(r.text, "lxml")` to `BeautifulSoup(r.text, "html.parser")`
 
